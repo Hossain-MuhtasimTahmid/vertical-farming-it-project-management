@@ -1,6 +1,12 @@
-﻿# Risk, quality and operational acceptance
+# Risk, quality and operational acceptance
 
 [Project guide](README.md) · [Delivery plan](Project-plan.md)
+
+## Controls from the project charter
+
+The team proposes moisture-resistant sensor enclosures and two-point calibration for high humidity. Power continuity measures include UPS backup for the central MQTT brokers and surge protection. The project manager requests spare microcontrollers during vendor selection.
+
+Operations tracks packet delivery and uptime continuously, archives raw and aggregated readings in cloud storage and compares utility bills monthly. Quarterly reviews track the five-percentage-point gross margin target. At month nine, document equipment failures and lessons for future analytics. These are targets and proposed controls. The test procedures below expand on the team charter.
 
 ## Proposed operating model
 

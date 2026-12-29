@@ -1,21 +1,21 @@
-ID,Activity,Predecessors,Low,Mode,High,Weeks,ES,EF,LS,LF,Float,Start,Finish
-A,Site Survey & Network Architecture,,1.0,2.0,3.0,2,0,2,0,2,0,2027-01-04,2027-01-15
-B,RFP & Sensor Vendor Selection,A,1.0,3.0,5.0,3,2,5,2,5,0,2027-01-18,2027-02-05
-C,Hardware & Data Requirements Spec,B,2.0,4.0,6.0,4,5,9,5,9,0,2027-02-08,2027-03-05
-D,Design Sensor Enclosure & Circuit Board,C,3.0,4.0,5.0,4,9,13,9,13,0,2027-03-08,2027-04-02
-E,Design Central Data Hub Architecture,C,1.0,3.0,5.0,3,9,12,18,21,9,2027-03-08,2027-03-26
-F,Design HVAC & Nutrient Control Rules,C,1.0,2.0,3.0,2,9,11,25,27,16,2027-03-08,2027-03-19
-G,"Procure 1,200 Sensors & PCB Parts",D,3.0,5.0,7.0,5,13,18,13,18,0,2027-04-05,2027-05-07
-H,Procure Data Hub Server & Hardware,E,2.0,3.0,4.0,3,12,15,21,24,9,2027-03-29,2027-04-16
-I,Install Tower Rack Cabling & Power,G,3.0,4.0,5.0,4,18,22,18,22,0,2027-05-10,2027-06-04
-J,Flash Sensor Firmware & Bench Test,G,1.0,3.0,5.0,3,18,21,19,22,1,2027-05-10,2027-05-28
-K,Install Data Hub OS & Middleware,H,1.0,2.0,3.0,2,15,17,24,26,9,2027-04-19,2027-04-30
-L,Mount Sensors onto Tower Racks,I J,2.0,3.0,4.0,3,22,25,22,25,0,2027-06-07,2027-06-25
-M,Sensor Calibration & Accuracy Test,L,1.0,2.0,3.0,2,25,27,25,27,0,2027-06-28,2027-07-09
-N,Network Throughput & Stability Test,L K,1.0,1.0,1.0,1,25,26,26,27,1,2027-06-28,2027-07-02
-O,Connect System to HVAC Controllers,F M N,2.0,3.0,4.0,3,27,30,27,30,0,2027-07-12,2027-07-30
-P,Ground-Truth Data Validation,O,1.0,3.0,5.0,3,30,33,30,33,0,2027-08-02,2027-08-20
-Q,Perform FMEA Failure Analysis,P,1.0,2.0,3.0,2,33,35,33,35,0,2027-08-23,2027-09-03
-R,Operational Trial Run & Handover,Q,1.0,2.0,3.0,2,35,37,35,37,0,2027-09-06,2027-09-17
-S,Write SOPs & Train Maintenance Team,R,1.0,1.0,1.0,1,37,38,37,38,0,2027-09-20,2027-09-24
-T,Final Project Close-Out & Sign-Off,S,1.0,1.0,1.0,1,38,39,38,39,0,2027-09-27,2027-10-01
+ID,Activity,Predecessors,Low,Mode,High,Weeks,ES,EF,LS,LF,Float,Start,Finish,Engineers,Technicians,Kits,Budget_JPY_000,Smoothed_start_week
+A,Site Survey & Network Architecture,,1.0,2.0,3.0,2,0,2,0,2,0,2027-01-04,2027-01-15,2,2,0,300,1
+B,RFP & Sensor Vendor Selection,A,1.0,3.0,5.0,3,2,5,2,5,0,2027-01-18,2027-02-05,1,0,0,250,3
+C,Hardware & Data Requirements Spec,B,2.0,4.0,6.0,4,5,9,5,9,0,2027-02-08,2027-03-05,3,0,0,600,6
+D,Design Sensor Enclosure & Circuit Board,C,3.0,4.0,5.0,4,9,13,9,13,0,2027-03-08,2027-04-02,4,0,0,900,10
+E,Design Central Data Hub Architecture,C,1.0,2.0,6.0,3,9,12,18,21,9,2027-03-08,2027-03-26,3,0,0,500,10
+F,Design HVAC & Nutrient Control Rules,C,1.0,2.0,3.0,2,9,11,25,27,16,2027-03-08,2027-03-19,2,0,0,300,14
+G,"Procure 1,200 Sensors & PCB Parts",D,3.0,5.0,7.0,5,13,18,13,18,0,2027-04-05,2027-05-07,1,0,0,6000,14
+H,Procure Data Hub Server & Hardware,E,2.0,3.0,4.0,3,12,15,21,24,9,2027-03-29,2027-04-16,1,0,0,1500,13
+I,Install Tower Rack Cabling & Power,G,3.0,4.0,5.0,4,18,22,18,22,0,2027-05-10,2027-06-04,0,5,0,1000,19
+J,Flash Sensor Firmware & Bench Test,G,1.0,2.0,6.0,3,18,21,19,22,1,2027-05-10,2027-05-28,3,1,1,600,19
+K,Install Data Hub OS & Middleware,H,1.0,2.0,3.0,2,15,17,24,26,9,2027-04-19,2027-04-30,2,1,0,400,16
+L,Mount Sensors onto Tower Racks,I J,2.0,3.0,4.0,3,22,25,22,25,0,2027-06-07,2027-06-25,0,6,0,900,23
+M,Sensor Calibration & Accuracy Test,L,1.0,2.0,3.0,2,25,27,25,27,0,2027-06-28,2027-07-09,2,3,2,500,26
+N,Network Throughput & Stability Test,L K,1.0,1.0,1.0,1,25,26,26,27,1,2027-06-28,2027-07-02,2,1,1,250,26
+O,Connect System to HVAC Controllers,F M N,2.0,3.0,4.0,3,27,30,27,30,0,2027-07-12,2027-07-30,3,3,1,650,28
+P,Ground-Truth Data Validation,O,1.0,2.0,6.0,3,30,33,30,33,0,2027-08-02,2027-08-20,2,2,2,500,31
+Q,Perform FMEA Failure Analysis,P,1.0,2.0,3.0,2,33,35,33,35,0,2027-08-23,2027-09-03,3,0,0,350,34
+R,Operational Trial Run & Handover,Q,1.0,2.0,3.0,2,35,37,35,37,0,2027-09-06,2027-09-17,1,2,1,400,36
+S,Write SOPs & Train Maintenance Team,R,1.0,1.0,1.0,1,37,38,37,38,0,2027-09-20,2027-09-24,1,2,0,200,38
+T,Final Project Close-Out & Sign-Off,S,1.0,1.0,1.0,1,38,39,38,39,0,2027-09-27,2027-10-01,1,0,0,150,39
