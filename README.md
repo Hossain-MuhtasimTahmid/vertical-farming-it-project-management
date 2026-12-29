@@ -1,4 +1,4 @@
-# Verdant Canopy | Vertical farming IT project
+#  Vertical farming IT project
 
 **Group 2 · Academic case study · Hossain Muhtasim Tahmid**
 
